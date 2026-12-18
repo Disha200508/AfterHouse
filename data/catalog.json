@@ -1,0 +1,667 @@
+{
+  "brand": "AFTERHOURS",
+  "total_assets": 65,
+  "palette": [
+    "deep black",
+    "burgundy",
+    "plum",
+    "brushed brass"
+  ],
+  "lighting_and_style": "Cinematic luxury editorial photography on dark slate surface, soft warm directional light from the left casting gentle shadows, moody minimalist setting, no text, no logos.",
+  "collections": {
+    "candles": {
+      "count": 10,
+      "ids": "candle-01 to candle-10"
+    },
+    "clothing": {
+      "count": 10,
+      "ids": "clothing-01 to clothing-10"
+    },
+    "accessories": {
+      "count": 10,
+      "ids": "accessory-01 to accessory-10"
+    },
+    "lifestyle": {
+      "count": 10,
+      "ids": "lifestyle-01 to lifestyle-10"
+    },
+    "banners": {
+      "count": 5,
+      "ids": "banner-01 to banner-05",
+      "aspect_ratio": "16:9"
+    },
+    "quiz_answers": {
+      "count": 16,
+      "ids": "q1-a to q4-d",
+      "aspect_ratio": "4:5"
+    },
+    "quiz_results": {
+      "count": 4,
+      "ids": "result-nocturnal, result-minimalist, result-icon, result-dreamer",
+      "aspect_ratio": "4:5"
+    }
+  },
+  "assets": [
+    {
+      "id": "candle-01",
+      "category": "candle",
+      "title": "Burgundy Candle in Smoked Glass",
+      "filename": "candle-01_burgundy-candle-smoked-glass.png",
+      "material": "Hand-poured deep burgundy coconut-soy wax blend in a mouth-blown smoked glass vessel with an unbleached braided cotton wick.",
+      "fragrance": "Midnight Velvet — Black cherry, crushed clove, dark plum, and smoky vetiver.",
+      "specs": "~55 hours burn time | 240g | Clean, slow burn designed to softly scent medium-to-large evening spaces."
+    },
+    {
+      "id": "candle-02",
+      "category": "candle",
+      "title": "Ivory Candle in Ribbed Glass",
+      "filename": "candle-02_ivory-candle-ribbed-glass.png",
+      "material": "Creamy ivory beeswax and soy blend housed in a fluted, thick-walled clear ribbed glass tumbler with a single cotton wick.",
+      "fragrance": "Quiet Linen — White iris, bergamot peel, soft cashmere musk, and warm cedarwood.",
+      "specs": "~50 hours burn time | 220g | Refracts candlelight through the vertical ribbing for a serene, glowing ambiance."
+    },
+    {
+      "id": "candle-03",
+      "category": "candle",
+      "title": "Black Taper Candles in Brass Holders",
+      "filename": "candle-03_black-taper-candles-brass-holders.png",
+      "material": "Solid-dyed matte black beeswax tapers paired with weighted, antique-finish solid brass candlesticks.",
+      "fragrance": "Unscented (pure beeswax aroma with a faint hint of warm honey) so it never competes with dining or wine.",
+      "specs": "~10 hours per taper | Dripless formulation designed for late-night dinner tables and mantelpieces."
+    },
+    {
+      "id": "candle-04",
+      "category": "candle",
+      "title": "Three-Wick Candle in Black Bowl",
+      "filename": "candle-04_three-wick-candle-black-bowl.png",
+      "material": "Burgundy mineral-soy wax blend poured into a heavy, hand-thrown matte black stoneware bowl with three evenly spaced cotton wicks.",
+      "fragrance": "Ember & Fig — Smoked oud, charred cedar, dark currant, and spiced amber resin.",
+      "specs": "~70 hours burn time | 480g | Wide wax pool for a generous, room-filling fragrance throw and dramatic firelight."
+    },
+    {
+      "id": "candle-05",
+      "category": "candle",
+      "title": "Plum Pillar Candle on Marble",
+      "filename": "candle-05_plum-pillar-candle-marble.png",
+      "material": "Dense, mottled deep plum paraffin-beeswax pillar resting on a honed dark emperador marble coaster plinth.",
+      "fragrance": "Dark Orchard — Stewed black plum, roasted tonka bean, cardamom, and aged oak.",
+      "specs": "~65 hours burn time | Self-consuming pillar structure with a sculptural, architectural silhouette."
+    },
+    {
+      "id": "candle-06",
+      "category": "candle",
+      "title": "Amber Jar Candle with Figs",
+      "filename": "candle-06_amber-jar-candle-figs.png",
+      "material": "Natural ivory soy wax poured into an apothecary-style UV-protective amber glass jar.",
+      "fragrance": "Nocturne Fig — Ripe black mission fig, crushed fig leaf, creamy sandalwood, and golden amber.",
+      "specs": "~45 hours burn time | 200g | Earthy-sweet balance suited for bedrooms, studies, and reading nooks."
+    },
+    {
+      "id": "candle-07",
+      "category": "candle",
+      "title": "Three Mini Candles in Black Box",
+      "filename": "candle-07_three-mini-candles-black-box.png",
+      "material": "Trio of travel-sized smoked, ribbed, and tinted glass votives filled with coconut-soy wax, nestled in a linen-textured matte black presentation box.",
+      "fragrance": "Discovery set featuring Midnight Velvet (burgundy), Dark Orchard (plum), and Ember & Fig (smoked ribbed glass).",
+      "specs": "~18 hours each (54 hours total) | 3 × 70g | Ideal for gifting or layering scents across rooms."
+    },
+    {
+      "id": "candle-08",
+      "category": "candle",
+      "title": "Crescent Moon Wax Candle",
+      "filename": "candle-08_crescent-moon-wax-candle.png",
+      "material": "Hand-cast sculptural plum-black beeswax and soy blend molded into a sharp, minimalist crescent silhouette.",
+      "fragrance": "Lunar Incense — Cold frankincense, night-blooming jasmine, damp stone, and myrrh.",
+      "specs": "~25 hours burn time | Designed primarily as a sculptural centerpiece object that burns down gracefully."
+    },
+    {
+      "id": "candle-09",
+      "category": "candle",
+      "title": "Snuffed Candle with Smoke",
+      "filename": "candle-09_snuffed-candle-smoke.png",
+      "material": "Deep burgundy vegetable-wax blend in a heavy smoked glass tumbler, formulated for a clean extinguish with minimal soot.",
+      "fragrance": "Aftermath — Birch tar, smoldering cedarwood, black pepper, and lingering vanilla smoke.",
+      "specs": "~55 hours burn time | 240g | Captures the intimate, lingering atmosphere of the moment the flame goes out."
+    },
+    {
+      "id": "candle-10",
+      "category": "candle",
+      "title": "Candle with Brass Lid",
+      "filename": "candle-10_candle-brass-lid.png",
+      "material": "Charcoal-tinted wax in a thick dark glass vessel topped with a precision-machined, heavy brushed brass lid that doubles as a snuffer and dust cover.",
+      "fragrance": "Gilded Oud — Saffron, smoked leather, dry patchouli, and warm labdanum.",
+      "specs": "~60 hours burn time | 260g | The weighted brass lid seals in the fragrance oils between burns."
+    },
+    {
+      "id": "clothing-01",
+      "category": "clothing",
+      "title": "Plum Velvet Robe",
+      "filename": "clothing-01_plum-velvet-robe.png",
+      "material": "Heavyweight plush cotton-silk velvet in deep plum, lined with smooth tonal satin and finished with a wide matching tie belt.",
+      "fit_and_details": "Relaxed wrap silhouette with a shawl collar, deep patch pockets, and wide turned-back cuffs.",
+      "care_and_occasion": "Dry clean recommended | Designed for unhurried midnight lounging over pyjamas or bare skin."
+    },
+    {
+      "id": "clothing-02",
+      "category": "clothing",
+      "title": "Midnight Blue Silk Shirt",
+      "filename": "clothing-02_midnight-blue-silk-shirt.png",
+      "material": "22-momme 100% mulberry silk charmeuse in a deep midnight navy with natural smoked mother-of-pearl buttons.",
+      "fit_and_details": "Fluid, slightly relaxed tailoring with a sharp point collar, curved hem, and single-button mitered cuffs.",
+      "care_and_occasion": "Dry clean or gentle hand wash cold | Transitions effortlessly from late-night dinners to sharp layered looks."
+    },
+    {
+      "id": "clothing-03",
+      "category": "clothing",
+      "title": "Black Blazer with Satin Lapels",
+      "filename": "clothing-03_black-blazer-satin-lapels.png",
+      "material": "Fine Italian virgin wool barathea in jet black with lustrous silk-satin peak lapels and covered buttons.",
+      "fit_and_details": "Structured shoulders, single-breasted one-button closure, jetted pockets, and a full cupro lining.",
+      "care_and_occasion": "Dry clean only | The definitive evening anchor piece for formal nights and cocktail hours."
+    },
+    {
+      "id": "clothing-04",
+      "category": "clothing",
+      "title": "Burgundy Slip Dress",
+      "filename": "clothing-04_burgundy-slip-dress.png",
+      "material": "Bias-cut 19-momme mulberry silk satin in rich burgundy wine with a luminous liquid drape.",
+      "fit_and_details": "Midi-length silhouette with delicate adjustable spaghetti straps and a soft V-neckline.",
+      "care_and_occasion": "Dry clean or cold hand wash | Skims the body naturally for effortless movement after dark."
+    },
+    {
+      "id": "clothing-05",
+      "category": "clothing",
+      "title": "Ivory Knit Sweater",
+      "filename": "clothing-05_ivory-knit-sweater.png",
+      "material": "100% Grade-A Mongolian cashmere in warm ivory, knitted in a dense, tactile cable-knit pattern.",
+      "fit_and_details": "Cozy relaxed fit with dropped shoulders, chunky ribbed crewneck, cuffs, and hem.",
+      "care_and_occasion": "Hand wash cold and dry flat | Built for warmth and understated texture on cool evenings."
+    },
+    {
+      "id": "clothing-06",
+      "category": "clothing",
+      "title": "Black Wide-Leg Trousers",
+      "filename": "clothing-06_black-wide-leg-trousers.png",
+      "material": "Mid-weight brushed wool-twill in deep matte black with a clean, crisp crease.",
+      "fit_and_details": "High-rise waist with double front pleats, concealed hook-and-bar closure, side slant pockets, and a sweeping wide leg.",
+      "care_and_occasion": "Dry clean recommended | Balances architectural polish with relaxed comfort."
+    },
+    {
+      "id": "clothing-07",
+      "category": "clothing",
+      "title": "Charcoal Wool Coat",
+      "filename": "clothing-07_charcoal-wool-coat.png",
+      "material": "Double-faced virgin wool and cashmere blend in deep charcoal melange with horn buttons.",
+      "fit_and_details": "Tailored knee-length overcoat featuring notched lapels, single-breasted front, welt pockets, and a smooth interior lining.",
+      "care_and_occasion": "Dry clean only | Engineered for crisp nighttime layering over suiting or heavy knitwear."
+    },
+    {
+      "id": "clothing-08",
+      "category": "clothing",
+      "title": "Wine Silk Pyjama Set",
+      "filename": "clothing-08_wine-silk-pyjama-set.png",
+      "material": "100% mulberry silk satin in deep wine-burgundy trimmed with contrasting matte black silk piping.",
+      "fit_and_details": "Two-piece set featuring a relaxed button-up shirt with a notched collar and chest pocket, paired with straight-leg elastic-waist trousers.",
+      "care_and_occasion": "Gentle cold hand wash or dry clean | Breathable, thermoregulating sleepwear crafted for restorative nights."
+    },
+    {
+      "id": "clothing-09",
+      "category": "clothing",
+      "title": "Black Oversized T-Shirt",
+      "filename": "clothing-09_black-oversized-tshirt.png",
+      "material": "280 GSM heavyweight combed organic cotton jersey in garment-dyed matte black.",
+      "fit_and_details": "Boxy, dropped-shoulder silhouette with a thick, structured ribbed crewneck collar and double-needle stitched hems.",
+      "care_and_occasion": "Machine wash cold inside out | An elevated foundational piece designed to hold its shape under blazers or coats."
+    },
+    {
+      "id": "clothing-10",
+      "category": "clothing",
+      "title": "Plum Velvet Bomber Jacket",
+      "filename": "clothing-10_plum-velvet-bomber-jacket.png",
+      "material": "Dense cotton-blend velvet in deep plum with gunmetal two-way zipper hardware and matte ribbed knit trim.",
+      "fit_and_details": "Classic blouson fit with a stand-up ribbed collar, angled welt pockets, and a quilted satin interior lining.",
+      "care_and_occasion": "Dry clean only | Merges relaxed street tailoring with rich evening texture."
+    },
+    {
+      "id": "accessory-01",
+      "category": "accessory",
+      "title": "Brass Signet Ring",
+      "filename": "accessory-01_brass-signet-ring.png",
+      "material": "Solid recycled brass with a satin brushed finish and protective anti-tarnish lacquer.",
+      "design_and_details": "Cushion-shaped flat face with softly tapered shoulders and a rounded comfort-fit interior band.",
+      "care_and_occasion": "Wipe clean with a soft dry cloth; avoid water and perfumes | A bold, minimal anchor piece that develops a warm patina over time."
+    },
+    {
+      "id": "accessory-02",
+      "category": "accessory",
+      "title": "Crescent Moon Pendant",
+      "filename": "accessory-02_crescent-moon-pendant.png",
+      "material": "18k gold vermeil over sterling silver with a matte satin pendant finish and polished fine cable chain.",
+      "design_and_details": "Sculpted crescent moon charm suspended on an adjustable 18–20 inch chain with a secure spring-ring clasp.",
+      "care_and_occasion": "Store in a dry pouch when not worn | Subtle nocturnal symbolism crafted for solo wear or layered styling."
+    },
+    {
+      "id": "accessory-03",
+      "category": "accessory",
+      "title": "Gold Hoop Earrings",
+      "filename": "accessory-03_gold-hoop-earrings.png",
+      "material": "18k gold-plated sterling silver with a high-polish organic finish.",
+      "design_and_details": "Chunky, gently undulating sculpted hoops with a hollow lightweight construction and seamless hinged snap-post closures.",
+      "care_and_occasion": "Wipe with a jewelry cloth after wear | Designed to catch dim evening light effortlessly without weighing down the lobe."
+    },
+    {
+      "id": "accessory-04",
+      "category": "accessory",
+      "title": "Black Leather Shoulder Bag",
+      "filename": "accessory-04_black-leather-shoulder-bag.png",
+      "material": "Full-grain Italian vegetable-tanned calfskin in matte black, lined in burgundy suede, with solid brushed brass hardware.",
+      "design_and_details": "Structured flap silhouette with a concealed push-lock clasp, adjustable shoulder strap, and interior zip compartment.",
+      "care_and_occasion": "Condition leather periodically with a neutral balm | Sized cleanly for evening essentials from dinner through late hours."
+    },
+    {
+      "id": "accessory-05",
+      "category": "accessory",
+      "title": "Burgundy Silk Scarf",
+      "filename": "accessory-05_burgundy-silk-scarf.png",
+      "material": "100% 16-momme mulberry silk twill in deep wine-burgundy with a subtle luminous sheen.",
+      "design_and_details": "Square silhouette (70 × 70 cm) finished with meticulous hand-rolled edges.",
+      "care_and_occasion": "Dry clean only | Versatile styling at the neck, wrist, or knotted onto a leather bag handle."
+    },
+    {
+      "id": "accessory-06",
+      "category": "accessory",
+      "title": "Black Dial Watch",
+      "filename": "accessory-06_black-dial-watch.png",
+      "material": "Brushed brass-tone stainless steel case, domed sapphire crystal, matte black dial, and full-grain black calfskin strap.",
+      "design_and_details": "Minimalist baton hour markers, slim two-hand quartz movement, 38mm case diameter, and matching brass pin buckle.",
+      "care_and_occasion": "Splash resistant (3 ATM); avoid submerging | Quiet architectural precision designed for low-light elegance."
+    },
+    {
+      "id": "accessory-07",
+      "category": "accessory",
+      "title": "Tortoiseshell Sunglasses",
+      "filename": "accessory-07_tortoiseshell-sunglasses.png",
+      "material": "Hand-polished dark Havana tortoiseshell Mazzucchelli acetate with warm amber-brown UV400 tinted lenses and brass rivet pins.",
+      "design_and_details": "Classic sculpted square frame with reinforced five-barrel hinges and contoured nose bridge.",
+      "care_and_occasion": "Clean lenses with the included microfiber cloth | Balances vintage cinema poise with modern all-day comfort."
+    },
+    {
+      "id": "accessory-08",
+      "category": "accessory",
+      "title": "Black Leather Wallet",
+      "filename": "accessory-08_black-leather-wallet.png",
+      "material": "Supple matte black full-grain calfskin with tonal waxed-cotton stitching and hand-painted edges.",
+      "design_and_details": "Ultra-slim bifold construction featuring six card slots, a full-length bill compartment, and RFID lining.",
+      "care_and_occasion": "Wipe with a damp cloth and keep dry | Engineered to slip cleanly into tailored blazer or trouser pockets without bulk."
+    },
+    {
+      "id": "accessory-09",
+      "category": "accessory",
+      "title": "Brass Cuff Bracelet",
+      "filename": "accessory-09_brass-cuff-bracelet.png",
+      "material": "Solid cast brass finished with a hand-brushed matte texture and softly rounded inner edges.",
+      "design_and_details": "Architectural open cuff featuring a fluid diagonal twist motif that plays with directional light.",
+      "care_and_occasion": "Polish lightly to preserve luster or allow natural aging | A sculptural standalone statement piece for the wrist."
+    },
+    {
+      "id": "accessory-10",
+      "category": "accessory",
+      "title": "Black Belt with Brass Buckle",
+      "filename": "accessory-10_black-belt-brass-buckle.png",
+      "material": "Thick bridle-grade black full-grain leather paired with a solid cast brushed brass roller buckle.",
+      "design_and_details": "32mm width with tonal saddle stitching, a single leather keeper loop, and softly beveled edges.",
+      "care_and_occasion": "Hang vertically when not in use | Grounds tailored trousers, wool coats, or evening denim effortlessly."
+    },
+    {
+      "id": "lifestyle-01",
+      "category": "lifestyle",
+      "title": "Black Ceramic Mug with Steam",
+      "filename": "lifestyle-01_black-ceramic-mug-steam.png",
+      "material": "Wheel-thrown matte black stoneware with a silky satin-glazed interior and unglazed tactile exterior base.",
+      "design_and_details": "320 ml capacity with an ergonomically curved handle and thick walls engineered to retain heat comfortably.",
+      "care_and_occasion": "Dishwasher and microwave safe | Built for quiet midnight herbal teas, espresso, or spiced nightcaps."
+    },
+    {
+      "id": "lifestyle-02",
+      "category": "lifestyle",
+      "title": "Burgundy Linen Journal with Brass Pen",
+      "filename": "lifestyle-02_burgundy-linen-journal-brass-pen.png",
+      "material": "Fine Belgian bookcloth linen cover in deep burgundy with 120 GSM archival ivory fountain-pen-friendly paper, paired with a solid unlacquered brushed brass rollerball pen.",
+      "design_and_details": "Smyth-sewn lay-flat binding, matching burgundy grosgrain ribbon bookmark, and 192 subtly dotted pages.",
+      "care_and_occasion": "Refillable ink cartridge | Designed for late-night reflections, sketches, and quiet desk rituals."
+    },
+    {
+      "id": "lifestyle-03",
+      "category": "lifestyle",
+      "title": "Dark Glass Perfume Bottle",
+      "filename": "lifestyle-03_dark-glass-perfume-bottle.png",
+      "material": "Heavyweight architectural smoked flint glass flacon topped with a weighted magnetic matte black aluminum cap.",
+      "fragrance": "Afterhours Eau de Parfum — Black cardamom, smoked plum, crushed iris root, dark suede, and dry ambergris.",
+      "specs": "100 ml | Extrait-strength longevity (10+ hours) designed to linger intimately on skin and wool coats."
+    },
+    {
+      "id": "lifestyle-04",
+      "category": "lifestyle",
+      "title": "Smoked Glass Reed Diffuser",
+      "filename": "lifestyle-04_smoked-glass-reed-diffuser.png",
+      "material": "Thick smoked cylindrical glass vessel filled with alcohol-free botanical carrier oil and eight porous matte black rattan reeds.",
+      "fragrance": "Smoked Cedar & Fig — Dark fig leaf, charred cedarwood, black tea, and warm labdanum resin.",
+      "specs": "200 ml | Continuously scents entryways, bedrooms, or dressing rooms for 4 to 5 months."
+    },
+    {
+      "id": "lifestyle-05",
+      "category": "lifestyle",
+      "title": "Brass Table Lamp",
+      "filename": "lifestyle-05_brass-table-lamp.png",
+      "material": "Solid brushed brass stem, weighted stepped base, and dome shade housing an integrated warm-white LED diffuser.",
+      "design_and_details": "Cordless rechargeable design with a touch-sensitive three-stage dimmer switch concealed at the base (2700K candlelight warmth).",
+      "specs": "Up to 24 hours of battery life per charge | Casts a focused, glare-free pool of light over nightstands or dining tables."
+    },
+    {
+      "id": "lifestyle-06",
+      "category": "lifestyle",
+      "title": "Plum Silk Sleep Mask",
+      "filename": "lifestyle-06_plum-silk-sleep-mask.png",
+      "material": "22-momme 100% Grade-6A mulberry silk charmeuse in deep plum with pure silk floss interior padding.",
+      "design_and_details": "Gently contoured eye coverage, tonal piped seams, and a soft silk-covered elastic strap that prevents hair creases.",
+      "care_and_occasion": "Hand wash cold with mild silk detergent | Blocks ambient city light while protecting delicate skin overnight."
+    },
+    {
+      "id": "lifestyle-07",
+      "category": "lifestyle",
+      "title": "Two Crystal Tumblers on Black Tray",
+      "filename": "lifestyle-07_crystal-tumblers-black-tray.png",
+      "material": "Lead-free hand-cut heavy crystal rocks glasses paired with a honed matte black basalt serving tray.",
+      "design_and_details": "Deep geometric diamond-cut facets engineered to catch and refract candlelight, holding 300 ml each.",
+      "care_and_occasion": "Hand wash crystal recommended; wipe stone tray damp | Crafted for neat spirits, smoked cocktails, and late-night pours."
+    },
+    {
+      "id": "lifestyle-08",
+      "category": "lifestyle",
+      "title": "Black Gift Box with Burgundy Ribbon",
+      "filename": "lifestyle-08_black-gift-box-burgundy-ribbon.png",
+      "material": "Rigid heavyweight matte black paperboard with a soft-touch linen grain finish, tied with a double-faced burgundy silk-satin ribbon.",
+      "design_and_details": "Clean telescopic lift-off lid with reinforced corners and a deep charcoal interior cavity.",
+      "occasion": "Signature AFTERHOURS presentation packaging designed to be kept and reused for keepsakes."
+    },
+    {
+      "id": "lifestyle-09",
+      "category": "lifestyle",
+      "title": "Wine Velvet Cushion",
+      "filename": "lifestyle-09_wine-velvet-cushion.png",
+      "material": "Plush heavyweight cotton-silk velvet in deep wine-burgundy filled with a generous ethically sourced duck-feather and down insert.",
+      "design_and_details": "50 × 50 cm square silhouette featuring tonal piped edges and a concealed antique brass zipper closure.",
+      "care_and_occasion": "Dry clean cover only | Adds rich tactile depth and moody warmth to sofas, armchairs, or beds."
+    },
+    {
+      "id": "lifestyle-10",
+      "category": "lifestyle",
+      "title": "Black Incense Holder with Smoke",
+      "filename": "lifestyle-10_black-incense-holder-smoke.png",
+      "material": "Hand-carved honed matte black soapstone vessel paired with charcoal-dipped bamboo incense sticks.",
+      "fragrance": "Nocturne Smoke — Japanese hinoki cypress, smoldering frankincense, black pepper, and dry vetiver.",
+      "specs": "Elongated ash-catching trough with a precision brass aperture | Grounds the room with a clean, meditative ribbon of smoke."
+    },
+    {
+      "id": "banner-01",
+      "category": "banner",
+      "aspect_ratio": "16:9",
+      "title": "Midnight Rituals Hero Banner",
+      "filename": "banner-01_midnight-rituals-hero.png",
+      "composition": "Smoked glass Afterhours flacon, steaming matte black ceramic mug, burgundy linen journal, and brushed brass pen arranged on dark slate against draped plum velvet.",
+      "copy_space": "Generous moody negative space across the left half for hero headlines, subcopy, and primary CTAs."
+    },
+    {
+      "id": "banner-02",
+      "category": "banner",
+      "aspect_ratio": "16:9",
+      "title": "Evening Ambience & Lighting Banner",
+      "filename": "banner-02_evening-ambience-lighting.png",
+      "composition": "Cordless brushed brass table lamp casting a warm pool of light over two hand-cut crystal rocks tumblers against deep burgundy velvet drapes.",
+      "copy_space": "Clean, shadowy expanse across the right side ideal for category headers or collection storytelling."
+    },
+    {
+      "id": "banner-03",
+      "category": "banner",
+      "aspect_ratio": "16:9",
+      "title": "Home Fragrance Banner",
+      "filename": "banner-03_home-fragrance.png",
+      "composition": "Smoked glass reed diffuser paired with the matte black soapstone incense holder and a rising ribbon of hinoki smoke against a textured plum plaster wall.",
+      "copy_space": "Expansive dark left panel designed for fragrance notes, editorial quotes, or product spotlight text."
+    },
+    {
+      "id": "banner-04",
+      "category": "banner",
+      "aspect_ratio": "16:9",
+      "title": "Rest & Lounge Banner",
+      "filename": "banner-04_rest-and-lounge.png",
+      "composition": "Deep plum 22-momme mulberry silk sleep mask resting against a plush wine-burgundy velvet cushion on a honed dark slate bench.",
+      "copy_space": "Wide, calm slate and shadow area on the right suited for sleepwear, textiles, or wind-down ritual messaging."
+    },
+    {
+      "id": "banner-05",
+      "category": "banner",
+      "aspect_ratio": "16:9",
+      "title": "Signature Gifting Banner",
+      "filename": "banner-05_signature-gifting.png",
+      "composition": "Matte black rigid presentation box tied with a double-faced burgundy satin ribbon, framed by soft candlelight bokeh in the background.",
+      "copy_space": "Deep atmospheric left side built for gifting calls to action, monogramming details, or seasonal edits."
+    },
+    {
+      "id": "q1-a",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What is your evening pour?",
+      "title": "Smoked Old Fashioned",
+      "filename": "q1-a_smoked-old-fashioned.png",
+      "mood_and_ritual": "Amber spirit poured over a single hand-cut clear ice cube with a charred orange peel twist.",
+      "persona_signal": "Classic, grounded, and drawn to bold, slow-sipping warmth."
+    },
+    {
+      "id": "q1-b",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What is your evening pour?",
+      "title": "Deep Burgundy Wine",
+      "filename": "q1-b_deep-burgundy-wine.png",
+      "mood_and_ritual": "Rich garnet Pinot Noir catching warm candlelight in a delicate, long-stemmed crystal glass.",
+      "persona_signal": "Romantic, unhurried, and appreciative of quiet complexity."
+    },
+    {
+      "id": "q1-c",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What is your evening pour?",
+      "title": "Espresso Martini",
+      "filename": "q1-c_espresso-martini.png",
+      "mood_and_ritual": "Velvety dark crema topped with three roasted coffee beans in a sleek minimalist coupe.",
+      "persona_signal": "Sharp, magnetic, and built for late-night conversations that last past midnight."
+    },
+    {
+      "id": "q1-d",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What is your evening pour?",
+      "title": "Lavender Herbal Tea",
+      "filename": "q1-d_lavender-herbal-tea.png",
+      "mood_and_ritual": "Steaming dark infusion in matte black stoneware paired with dried botanical lavender.",
+      "persona_signal": "Restorative, intentional, and deeply attuned to calm wind-down rituals."
+    },
+    {
+      "id": "q2-a",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening atmosphere",
+      "title": "Single Flickering Candle",
+      "filename": "q2-a_single-flickering-candle.png",
+      "mood_and_ritual": "A solitary matte black glass vessel casting an intimate, pulsing golden glow.",
+      "persona_signal": "Minimalist elegance and soft, focused warmth."
+    },
+    {
+      "id": "q2-b",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening atmosphere",
+      "title": "Curling Incense Smoke",
+      "filename": "q2-b_curling-incense-smoke.png",
+      "mood_and_ritual": "Hand-carved black soapstone trough releasing a slow, meditative ribbon of smoke.",
+      "persona_signal": "Grounded, contemplative, and drawn to earthy, smoky textures."
+    },
+    {
+      "id": "q2-c",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening atmosphere",
+      "title": "Smoked Glass Diffuser",
+      "filename": "q2-c_smoked-glass-diffuser.png",
+      "mood_and_ritual": "Architectural smoked glass with matte black rattan reeds offering effortless, constant scent.",
+      "persona_signal": "Refined, effortless, and quietly composed."
+    },
+    {
+      "id": "q2-d",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening atmosphere",
+      "title": "Brushed Brass Oil Burner",
+      "filename": "q2-d_brushed-brass-oil-burner.png",
+      "mood_and_ritual": "Warm botanical oils gently heated by a soft tealight beneath solid brushed brass.",
+      "persona_signal": "Tactile, luminous, and fond of artisanal, hands-on rituals."
+    },
+    {
+      "id": "q3-a",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening wind-down texture",
+      "title": "Plum Mulberry Silk",
+      "filename": "q3-a_plum-silk-sleep-mask.png",
+      "mood_and_ritual": "Smooth 22-momme mulberry silk charmeuse in deep plum, cool and weightless against the skin.",
+      "persona_signal": "Restorative, tactile, and devoted to uninterrupted, indulgent rest."
+    },
+    {
+      "id": "q3-b",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening wind-down texture",
+      "title": "Wine Velvet Cushion",
+      "filename": "q3-b_wine-velvet-cushion.png",
+      "mood_and_ritual": "Heavyweight cotton-silk velvet in deep wine-burgundy with soft tonal piping.",
+      "persona_signal": "Plush, cocooning, and drawn to rich, moody interiors."
+    },
+    {
+      "id": "q3-c",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening wind-down texture",
+      "title": "Burgundy Linen & Brass",
+      "filename": "q3-c_burgundy-linen-journal.png",
+      "mood_and_ritual": "Woven Belgian bookcloth paired with a solid unlacquered brass pen on cool dark slate.",
+      "persona_signal": "Thoughtful, analog, and grounded in quiet late-night reflection."
+    },
+    {
+      "id": "q3-d",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "Choose your evening wind-down texture",
+      "title": "Warm Brushed Brass Glow",
+      "filename": "q3-d_brushed-brass-lamp.png",
+      "mood_and_ritual": "Solid brushed brass casting a low, glare-free pool of warm 2700K candlelight.",
+      "persona_signal": "Architectural, composed, and attuned to soft ambient light."
+    },
+    {
+      "id": "q4-a",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What completes your midnight ritual?",
+      "title": "Smoked Glass Parfum",
+      "filename": "q4-a_smoked-glass-perfume.png",
+      "mood_and_ritual": "A final veil of black cardamom, smoked plum, and dark suede before stepping into the night.",
+      "persona_signal": "Magnetic, intimate, and unforgettable in close company."
+    },
+    {
+      "id": "q4-b",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What completes your midnight ritual?",
+      "title": "Signature Gift Box",
+      "filename": "q4-b_black-gift-box-burgundy-ribbon.png",
+      "mood_and_ritual": "Rigid matte black paperboard wrapped cleanly in double-faced burgundy silk-satin ribbon.",
+      "persona_signal": "Intentional, generous, and drawn to keepsake presentation."
+    },
+    {
+      "id": "q4-c",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What completes your midnight ritual?",
+      "title": "Crystal Tumblers for Two",
+      "filename": "q4-c_crystal-tumblers-black-tray.png",
+      "mood_and_ritual": "Hand-cut lead-free crystal glasses resting on honed matte black basalt, waiting to be poured.",
+      "persona_signal": "Shared, unhurried, and built for late-night conversation."
+    },
+    {
+      "id": "q4-d",
+      "category": "quiz_answer",
+      "aspect_ratio": "4:5",
+      "question": "What completes your midnight ritual?",
+      "title": "Matte Black Stoneware Mug",
+      "filename": "q4-d_matte-black-ceramic-mug.png",
+      "mood_and_ritual": "Wheel-thrown matte black stoneware with a silky satin glaze, made to hold quiet warmth.",
+      "persona_signal": "Minimalist, self-contained, and anchored in calm solitude."
+    },
+    {
+      "id": "result-nocturnal",
+      "category": "quiz_result",
+      "aspect_ratio": "4:5",
+      "title": "The Nocturnal",
+      "filename": "result-nocturnal.png",
+      "visual_composition": "Smoked glass Afterhours flacon paired with a matte black soapstone incense holder releasing a curling ribbon of smoke over draped burgundy velvet on dark slate.",
+      "persona_profile": "Magnetic, contemplative, and drawn to moody, smoke-laced rituals after dark.",
+      "signature_pairings": [
+        "lifestyle-03",
+        "lifestyle-10",
+        "candle-09"
+      ]
+    },
+    {
+      "id": "result-minimalist",
+      "category": "quiz_result",
+      "aspect_ratio": "4:5",
+      "title": "The Minimalist",
+      "filename": "result-minimalist.png",
+      "visual_composition": "Matte black stoneware mug resting on a honed black stone tray beside a glowing brushed brass table lamp against burgundy drapery.",
+      "persona_profile": "Architectural, calm, and anchored in purposeful simplicity and soft ambient light.",
+      "signature_pairings": [
+        "lifestyle-01",
+        "lifestyle-05",
+        "clothing-09"
+      ]
+    },
+    {
+      "id": "result-icon",
+      "category": "quiz_result",
+      "aspect_ratio": "4:5",
+      "title": "The Icon",
+      "filename": "result-icon.png",
+      "visual_composition": "Two hand-cut crystal rocks tumblers on a matte black basalt tray beside a crystal coupe glass and a rigid black gift box tied with burgundy satin ribbon.",
+      "persona_profile": "Confident, generous, and built for late-night hosting, celebration, and keepsake presentation.",
+      "signature_pairings": [
+        "lifestyle-07",
+        "lifestyle-08",
+        "clothing-03"
+      ]
+    },
+    {
+      "id": "result-dreamer",
+      "category": "quiz_result",
+      "aspect_ratio": "4:5",
+      "title": "The Dreamer",
+      "filename": "result-dreamer.png",
+      "visual_composition": "Deep plum 22-momme mulberry silk sleep mask nestled beside a plush wine-burgundy velvet cushion, linen-bound hardcover journal, and brushed brass pen on dark slate.",
+      "persona_profile": "Tactile, restorative, and devoted to slow wind-down rituals and quiet late-night reflection.",
+      "signature_pairings": [
+        "lifestyle-06",
+        "lifestyle-09",
+        "lifestyle-02"
+      ]
+    }
+  ]
+}

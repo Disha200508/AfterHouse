@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-night text-ivory font-sans}
+h1,h2{@apply font-display font-medium}
+:focus-visible{outline:2px solid #C3A368;outline-offset:3px}
+.btn{@apply inline-block border border-brass rounded-sm px-6 py-3 hover:bg-burgundy}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,0 +1,2 @@
+import {forgot} from '../../actions';
+export default function Page(){return <main className="mx-auto max-w-sm px-5 pt-32"><h1 className="font-display text-4xl">Reset password</h1><form action={forgot} className="mt-5 space-y-3"><input name="email" type="email" required aria-label="Email" placeholder="Email" className="w-full border border-brass/50 bg-night p-3"/><button className="btn w-full bg-burgundy">Send reset link</button></form></main>}
